@@ -8,7 +8,7 @@
 
 <br>
 
-[🌐 Portfolio](https://hammad-nine.vercel.app) • [📧 Email](mailto:syedhammadahmed121@gmail.com) • [💼 LinkedIn](https://linkedin.com/in/syed-hammad-ahmed-412834287) • [🐦 Twitter](https://twitter.com/syed_hammad)
+[🌐 Portfolio](https://hammad-nine.vercel.app) • [📧 Email](mailto:syedhammadahmed121@gmail.com) • [💼 LinkedIn](https://linkedin.com/in/syed-hammad-ahmed-412834287) • [🐦 Twitter](https://twitter.com/syed__hammad)
 
 <img src="https://komarev.com/ghpvc/?username=hammad-000&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 
